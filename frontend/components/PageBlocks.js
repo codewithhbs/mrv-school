@@ -17,7 +17,7 @@ export default function PageBlocks({ page, fallbackText, defaultContent }) {
           {fallbackText ||
             "Content for this page will be added from the admin panel soon."}
         </p>
-      </div>
+      </div> 
     );
   }
 
